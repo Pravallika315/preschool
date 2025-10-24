@@ -1,0 +1,65 @@
+.section-page {
+  font-family: 'Fredoka One', cursive;
+  background: #f0fff0;
+  padding: 30px;
+  text-align: center;
+}
+
+.section-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.section-card {
+  background: #fff0f5;
+  border-radius: 15px;
+  padding: 15px;
+  width: 180px;
+  box-shadow: 0 0 10px #ccc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.section-card:hover {
+  transform: scale(1.05);
+}
+
+.section-card img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.section-card p {
+  font-size: 16px;
+  color: #333;
+}
+
+.complete-btn {
+  margin-top: 20px;
+  background: #32cd32;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+.badge {
+  margin-top: 20px;
+  font-size: 24px;
+  color: #ff4500;
+  animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}

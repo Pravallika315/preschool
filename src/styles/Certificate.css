@@ -1,0 +1,74 @@
+.certificate-page {
+  text-align: center;
+  padding: 2rem;
+  background-color: #f0fff0;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+.certificate-box {
+  border: 3px solid gold;
+  padding: 2rem;
+  border-radius: 12px;
+  background-color: #fff;
+  max-width: 600px;
+  margin: auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.certificate-box h1 {
+  color: #ff69b4;
+  font-size: 2rem;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}
+
+.recipient {
+  font-size: 1.8rem;
+  color: #32cd32;
+  margin: 0.5rem 0;
+}
+
+.message {
+  font-size: 1.1rem;
+  margin: 1rem 0;
+}
+
+.seal {
+  font-size: 1.5rem;
+  color: gold;
+  margin-top: 1rem;
+}
+
+.date, .signature {
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+
+.print-btn {
+  margin-top: 1.5rem;
+  padding: 0.5rem 1rem;
+  background-color: #32cd32;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .certificate-box, .certificate-box * {
+    visibility: visible;
+  }
+  .certificate-box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+  }
+}

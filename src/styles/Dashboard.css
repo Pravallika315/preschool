@@ -1,0 +1,32 @@
+/* src/pages/Dashboard.css */
+.dashboard {
+  padding: 2rem;
+  background-color: #fff8dc;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.dashboard h2 {
+  color: #ff69b4;
+}
+
+.dashboard ul {
+  list-style: none;
+  padding: 0;
+}
+
+.dashboard li {
+  margin: 0.5rem 0;
+  font-size: 1.2rem;
+}
+
+button {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #32cd32;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
